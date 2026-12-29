@@ -8,14 +8,16 @@ const projectsData = [
         id: "ai-learn-code",
         name: "Programming Learning Website with AI Support",
         shortDesc: "A platform for practicing programming through coding exercises, flashcards and quizzes, with automated AI feedback on every submission.",
-        thumbnail: null,
+        thumbnail: "User/image/learncode_home.png",
         coverGlyph: "</> AI",
         role: "Backend Developer",
-        type: "Graduation Thesis",
+        type: "Graduation Thesis · Team of 2",
         year: "09/2026 – Present",
         status: "In progress",
         githubUrl: "https://github.com/ChickenPTT/KLTN_2026_WebsiteLearnCode_AI",
-        links: [],
+        links: [
+            { label: "Live Demo", url: "https://kltn-learncode-web.onrender.com/" }
+        ],
         techStack: {
             "Backend": ["Java 26", "Spring Boot 4.1", "Spring Security (JWT + Refresh Token)", "Spring Data JPA", "Spring AOP"],
             "Frontend": ["React 18", "TypeScript", "Vite", "Tailwind CSS", "Monaco Editor"],
@@ -24,14 +26,19 @@ const projectsData = [
         },
         overview: "A web platform that helps learners practice programming through coding exercises, flashcards and quizzes, with automated AI feedback. It integrates Judge0 for online code execution, and Google Gemini (with Groq as a fallback) to analyse code errors and auto-generate new problems from templates.",
         features: [
-            "Built a complete full-stack architecture from scratch: REST API, SPA frontend and database design",
+            { type: "heading", text: "Highlights" },
             "Multi-layer AI integration (Gemini + Groq fallback) so feedback keeps working when one AI service is unavailable",
             "Real-time code execution and grading for 2 languages (Java, Python) via the Judge0 sandbox",
-            "Role-Based Access Control with 2 roles (Student / Admin) and endpoint-level authorization using JWT + refresh tokens",
-            "Automated audit logging with Spring AOP that tracks every admin operation",
-            "Admin dashboard with weekly submission statistics, success rates and user management"
+            "Coding exercises, flashcards and quizzes in one learning platform, with separate views for students and admins",
+            { type: "heading", text: "My contributions: backend" },
+            "Designed the PostgreSQL database schema and built the REST API with Spring Boot for exercises, quizzes, flashcards and code submissions",
+            "Implemented JWT authentication with refresh tokens and role-based access control (Student / Admin) using Spring Security",
+            "Integrated the Judge0 sandbox to execute and grade Java and Python code submissions in real time",
+            "Integrated Google Gemini for code-error analysis and auto-generated problems, with automatic fallback to Groq when Gemini is unavailable",
+            "Built admin APIs for weekly submission statistics, success rates and user management, with audit logging of admin actions via Spring AOP",
+            "Worked with a frontend teammate to define API contracts and integrate the React frontend"
         ],
-        gallery: []
+        gallery: ["User/image/learncode_home.png"]
     },
     {
         id: "sugar-petals",
@@ -39,13 +46,13 @@ const projectsData = [
         shortDesc: "An e-commerce platform to browse the menu, apply promo codes and combo deals, and order cakes and teas online for home delivery.",
         thumbnail: "User/image/Main_page.png",
         role: "Backend Developer",
-        type: "Team Project",
+        type: "Course Project · Customer Module",
         year: "06/2026 – 07/2026",
         githubUrl: "https://github.com/ChickenPTT/Web_Java_Cake-Tea",
         links: [],
         techStack: {
             "Backend": ["Java 17", "Spring Boot 4.1", "Spring Security (Form Login + RBAC)", "Spring Data JPA", "Spring AOP", "Spring Mail (SMTP)", "Spring Scheduled Tasks"],
-            "Frontend": ["Thymeleaf", "HTML5", "CSS3", "JavaScript", "Bootstrap"],
+            "Frontend": ["Thymeleaf", "HTML5", "CSS3", "Vanilla JavaScript"],
             "Database": ["MySQL"],
             "External services": ["Gmail SMTP"]
         },
